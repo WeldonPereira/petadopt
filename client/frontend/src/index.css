@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Quicksand", sans-serif;
+  background: linear-gradient(135deg, #fdf5e6 0%, #ffefd5 100%);
+  min-height: 100vh;
+  margin: 0;
+  background-attachment: fixed;
+}
+
+:root {
+  --brand-primary: #e67e51;
+  --brand-secondary: #436d58;
+}
